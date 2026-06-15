@@ -1,0 +1,126 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 0.5em 1.8em;
+    z-index: 1000;
+    background-color: #0F2044;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px;
+    height: 40px;
+    padding-bottom: 7px;
+}
+
+.logo {
+    font-weight: bolder;
+    padding-left: 1em;
+}
+
+.container ul {
+    padding-right: 1em;
+}
+
+.container a {
+    text-decoration: none;
+    color: rgb(133, 128, 128);
+}
+
+.container ul li {
+    list-style: none;
+    display: inline-block;
+    background-color: black;
+    padding: 0.3em 0.6em;
+    border-radius: 6px;
+    color: whitesmoke;
+    margin-top: 10px;
+}
+
+/* Use margin instead of padding to space out nav items */
+.container ul li:not(:last-child) {
+    margin-right: 1em;
+}
+
+.hero-info {
+    background-color: black;
+    padding-top: 90px; /* Moves content down so it doesn't hide behind fixed nav */
+}
+
+.hero-info h1 {
+    color: rgb(184, 171, 171);
+    padding: 10px;
+    padding-left: 30%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-info button:not(:last-child) {
+    margin-left: 30%;
+}
+
+.hero-info p {
+    color: rgb(124, 120, 120);
+    padding-left: 30%;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13px;
+}
+
+.hero-info button {
+    padding: 10px 30px;
+    margin-top: 20px;
+    border-radius: 10px;
+    background-color: rgb(104, 150, 34);
+    border: none; /* Removes default button border */
+}
+
+.hero-info button:hover {
+    color: white;
+    cursor: pointer;
+}
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 50px;
+    background-color: black;
+    height: 300px;
+}
+
+.hero-content img {
+    border-radius: 100px;
+    margin-right: 2em;
+    margin-top: 3em;
+}
+
+.case-study {
+    background-color: white;
+}
+
+.project-card {
+    display: flex;
+    justify-content: space-between;
+}
+
+.project-card img {
+    margin-top: 40px;
+    width: 40%;
+    height: 40%;
+    border-radius: 6px;
+    margin-right: 5em;
+}
+
+/* Standardized to lowercase 'project' to prevent ID case errors */
+#project img {
+    margin-left: 5%;
+    margin-top: 80px;
+    width: 60%;
+}
